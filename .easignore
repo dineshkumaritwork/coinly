@@ -1,0 +1,46 @@
+# Coinly EAS ignore. EAS resolves ignore from the git root.
+# Keep in sync with CoinlyApp/.gitignore + build artifacts exclusion.
+
+# local env files
+.env*.local
+
+# tooling / dev-only dirs
+opencode.jsonc
+.playwright-mcp/
+*.log
+
+# macOS
+.DS_Store
+*.pem
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native (prebuild regenerates these on EAS; never upload local build dirs).
+# Anchored to the Expo project root: an unanchored "android/" would also match
+# modules/coinly-share/android|ios and silently drop the local native module
+# from EAS archives.
+/CoinlyApp/android/
+/CoinlyApp/ios/
+# Local native module build outputs (keep their sources).
+modules/**/android/build/
+modules/**/ios/build/
+.kotlin/
+node_modules/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro / debug
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# typescript
+*.tsbuildinfo

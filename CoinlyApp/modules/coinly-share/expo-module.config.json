@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["CoinlyShareModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.coinlyshare.CoinlyShareModule"]
+  }
+}
